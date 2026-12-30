@@ -9,3 +9,15 @@ dependencies = [
     "jupyter",
     "numpy",
 ]
+
+[tool.uv]
+override-dependencies = [
+    # socket-patch hosted: pins a patched transitive dependency; rollback removes it
+    "anyio==4.12.1",
+    # socket-patch hosted: pins a patched transitive dependency; rollback removes it
+    "certifi==2026.2.25",
+]
+
+[tool.uv.sources]
+anyio = { url = "https://patch.socket.dev/patch/pypi/anyio/4.12.1/93950950-d444-4240-b38f-d49a55d98a54/c2f72431-26bc-487b-949a-dfbe69942ce1/anyio-4.12.1-py3-none-any.whl" }
+certifi = { url = "https://patch.socket.dev/patch/pypi/certifi/2026.2.25/5e1ff53f-8c97-468d-abdc-6544eb7ddede/b7a2d2f6-2b99-4406-899b-a385dae68b1c/certifi-2026.2.25-py3-none-any.whl" }
