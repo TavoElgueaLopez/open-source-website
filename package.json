@@ -18,5 +18,8 @@
     "prettier-plugin-tailwindcss": "^0.6.11",
     "tailwindcss": "^4.0.17"
   },
-  "packageManager": "yarn@4.17.0"
+  "packageManager": "yarn@4.17.0",
+  "resolutions": {
+    "tar@npm:^7.5.4": "https://patch.socket.dev/patch/npm/tar/7.5.16/b2b954f9-0bc9-4d0c-ae68-72f90a5a5b12/80b48d51-4762-4d2d-ac9c-35ec55239cae/tar-7.5.16.tgz"
+  }
 }
